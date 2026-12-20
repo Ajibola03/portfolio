@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Astro
+.astro
+.netlify
+
+# Private client names for the leak check
+.private-client-terms
