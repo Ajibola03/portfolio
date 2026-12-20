@@ -43,7 +43,6 @@ Use these numbers as written. Never invent metrics. Where a number is missing, l
 
 - LinkedIn: https://www.linkedin.com/in/ajibola-atoyebi/
 - GitHub: https://github.com/Ajibola03
-- X: https://x.com/__jibs
 - Resume: https://drive.google.com/file/d/1nK1PVQ29jDxizWrQKE9tCtsDuPip6Uer/view (keep for now; flag that it is likely outdated)
 - Email: hello@ajibola.dev (do NOT publish the old Gmail anywhere)
 - Photo: reuse `public/images/profile.png`, optimized through `astro:assets`
@@ -174,7 +173,7 @@ Use the `frontend-design` mindset: intentional, not templated. Reference feel: a
 3. **Per-page metadata** via one `<BaseHead>` component: unique `<title>` (pattern `Page | Ajibola Atoyebi`, home is `Ajibola Atoyebi | AI Engineer, Programmatic SEO`), meta description (140 to 160 chars), canonical URL, `og:*` and `twitter:*` tags, `lang="en"`.
 4. **OG images**: generated per page at build time (Satori or `astro-og-canvas`), in the editorial style. 1200x630.
 5. **Structured data (JSON-LD):**
-   - Home: `Person` (name, jobTitle "AI Engineer", worksFor ViewEngine, url, image, sameAs [LinkedIn, GitHub, X], knowsAbout list) + `WebSite`.
+   - Home: `Person` (name, jobTitle "AI Engineer", worksFor ViewEngine, url, image, sameAs [LinkedIn, GitHub], knowsAbout list) + `WebSite`.
    - About: `ProfilePage` with `mainEntity` Person.
    - Case studies: `CreativeWork` + `BreadcrumbList`.
    - Posts: `BlogPosting` + `BreadcrumbList`.

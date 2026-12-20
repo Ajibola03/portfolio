@@ -16,7 +16,6 @@ export const SITE = {
   links: {
     linkedin: 'https://www.linkedin.com/in/ajibola-atoyebi/',
     github: 'https://github.com/Ajibola03',
-    x: 'https://x.com/__jibs',
     // TODO: likely outdated, replace once the resume is updated.
     resume: 'https://drive.google.com/file/d/1nK1PVQ29jDxizWrQKE9tCtsDuPip6Uer/view',
   },

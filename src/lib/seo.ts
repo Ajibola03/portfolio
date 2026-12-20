@@ -37,7 +37,7 @@ export function personSchema(imageUrl?: string) {
     ...(imageUrl ? { image: imageUrl } : {}),
     worksFor: { '@type': 'Organization', name: SITE.employer.name, url: SITE.employer.url },
     address: { '@type': 'PostalAddress', addressCountry: 'NG' },
-    sameAs: [SITE.links.linkedin, SITE.links.github, SITE.links.x],
+    sameAs: [SITE.links.linkedin, SITE.links.github],
     knowsAbout: [...SITE.knowsAbout],
   };
 }
